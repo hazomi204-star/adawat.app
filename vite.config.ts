@@ -9,6 +9,8 @@ const commitHash = execSync('git rev-parse --short HEAD').toString().trim();
 
 // https://vitejs.dev/config https://vitest.dev/config
 export default defineConfig({
+  // Set VITE_BASE=/adawat.app/ for GitHub Pages project sites; use / for a custom domain
+  base: process.env.VITE_BASE || '/',
   plugins: [react(), tsconfigPaths()],
   define: {
     'process.env': {},
