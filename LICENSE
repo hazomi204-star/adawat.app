@@ -1,21 +1,52 @@
-MIT License
+ADAWAT PROPRIETARY LICENSE
+Copyright (c) 2026 Adawat (https://github.com/hazomi204-star). All rights reserved.
 
-Copyright (c) 2024 Ibrahima Gaye Coulibaly
+1. SCOPE
+   This license applies to everything in this repository that is original to
+   Adawat: the Adawat name, logo, icons and visual identity; all code, text,
+   translations, configuration and other material added or changed by Adawat;
+   and the selection and arrangement of the project as a whole (the
+   "Adawat Works").
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+   Portions of this repository derived from the open-source project OmniTools
+   (https://github.com/iib0011/omni-tools), Copyright (c) 2024 Ibrahima Gaye
+   Coulibaly, remain available under the MIT License. Its full text and
+   copyright notice are kept in the file LICENSE-MIT-OmniTools and must be
+   preserved in any copy or substantial portion of that derived code. Nothing
+   in this license restricts the rights the MIT License grants for the
+   original OmniTools code as published by its author in the upstream
+   repository.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. PERMITTED
+   You may view the source code in this repository and use the Adawat
+   website for your own personal, non-commercial purposes.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. PROHIBITED WITHOUT PRIOR WRITTEN PERMISSION FROM ADAWAT
+   a. Using the Adawat Works, or any part of them, for any commercial
+      purpose, including selling, sublicensing, hosting as a paid or
+      ad-supported service, or including them in a commercial product.
+   b. Copying, modifying, adapting, translating, merging, or creating
+      derivative works of the Adawat Works.
+   c. Distributing, publishing or republishing the Adawat Works, in whole or
+      in part, in source or compiled form, including re-hosting a copy of
+      the website.
+   d. Using the Adawat name, logo, icons or visual identity, or any name or
+      logo confusingly similar to them.
+   e. Removing or altering any copyright, license or attribution notice.
+
+4. TERMINATION
+   Any breach of this license automatically ends your rights under it.
+
+5. NO WARRANTY, NO LIABILITY
+   THE ADAWAT WORKS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY LAW, ADAWAT IS NOT
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF
+   THE ADAWAT WORKS.
+
+6. PLATFORM TERMS
+   If this repository is public on GitHub, the GitHub Terms of Service still
+   allow other users to view it and to fork it within GitHub. That does not
+   grant any right beyond what is stated in this license.
+
+For permission requests, open an issue at
+https://github.com/hazomi204-star/adawat.app/issues
