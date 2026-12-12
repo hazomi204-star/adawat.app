@@ -1,3 +1,4 @@
-
-User-Agent: *
+User-agent: *
 Allow: /
+
+Sitemap: https://hazomi204-star.github.io/adawat.app/sitemap.xml
