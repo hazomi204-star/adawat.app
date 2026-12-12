@@ -7,6 +7,7 @@ import MenuIcon from '@mui/icons-material/Menu';
 import { Link, useNavigate } from 'react-router-dom';
 import logo from 'assets/logo.png';
 import logoWhite from 'assets/logo-white.png';
+import novaMark from '../../assets/nova-studio-mark.svg';
 import {
   Drawer,
   List,
@@ -163,6 +164,7 @@ const Navbar: React.FC<NavbarProps> = ({
               width={isMobile ? '120px' : '200px'}
             />
           </Link>
+          <a href="https://hazomi204-star.github.io/nova-agency-portfolio/" target="_blank" rel="noopener noreferrer" aria-label="NOVA Digital Studio"><img src={novaMark} width="34px" height="34px" alt="NOVA Studio" style={{ borderRadius: 8 }} /></a>
           <Typography
             component="span"
             variant="caption"
